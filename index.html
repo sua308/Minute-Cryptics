@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minute Cryptics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Minute Cryptics</h1>
+      <div class="meta">
+        <div class="timer" id="timer">60</div>
+        <div class="score" id="score">Score: 0</div>
+      </div>
+    </header>
+
+    <section class="game" id="game">
+      <div id="clue-area" class="clue-area">
+        <div id="clue-text" class="clue-text">Press Start to begin</div>
+        <div id="enumeration" class="enumeration"></div>
+      </div>
+
+      <div class="controls">
+        <input id="answer-input" class="answer-input" type="text" placeholder="Type your answer" autocomplete="off" />
+        <div class="buttons">
+          <button id="submit-btn" class="btn primary">Submit</button>
+          <button id="skip-btn" class="btn">Skip</button>
+          <button id="hint-btn" class="btn">Hint</button>
+          <button id="reveal-btn" class="btn danger">Reveal</button>
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <div id="progress">Clue <span id="clue-index">0</span> / <span id="clue-total">0</span></div>
+        <div id="message" class="message"></div>
+      </div>
+
+      <div class="start-controls">
+        <button id="start-btn" class="btn start">Start 60s Game</button>
+        <label for="seconds">Time:</label>
+        <select id="seconds">
+          <option value="30">30</option>
+          <option value="45">45</option>
+          <option value="60" selected>60</option>
+          <option value="90">90</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="end-screen" class="end-screen hidden">
+      <h2>Time's up!</h2>
+      <p id="final-score">You scored 0 points</p>
+      <p id="final-stats"></p>
+      <button id="play-again-btn" class="btn primary">Play Again</button>
+    </section>
+
+    <footer class="footer">
+      <div>High score: <span id="highscore">0</span></div>
+      <small>Minute Cryptics — quick cryptic-style puzzles</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
